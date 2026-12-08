@@ -1,0 +1,465 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 90;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CC9F390030ABEC3100029483 /* MonsterDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC9F38FF30ABEC2D00029483 /* MonsterDetailView.swift */; };
+		CC9F390230ABEC9B00029483 /* MonsterReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC9F390130ABEC9A00029483 /* MonsterReviewView.swift */; };
+		CC9F390430ABF7E900029483 /* MonsterStoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC9F390330ABF7DD00029483 /* MonsterStoryView.swift */; };
+		CCA411FC309C7EF6004481C8 /* GameModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA411FB309C7EEB004481C8 /* GameModels.swift */; };
+		CCA411FE309C7FD3004481C8 /* GameStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA411FD309C7FC9004481C8 /* GameStore.swift */; };
+		CCA41200309C80FC004481C8 /* StudyFile.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA411FF309C80EC004481C8 /* StudyFile.swift */; };
+		CCA41202309C816B004481C8 /* GeminiModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA41201309C8161004481C8 /* GeminiModels.swift */; };
+		CCA41204309C8210004481C8 /* AIQuestionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA41203309C81FF004481C8 /* AIQuestionService.swift */; };
+		CCA41206309C82CA004481C8 /* OCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA41205309C82C0004481C8 /* OCRService.swift */; };
+		CCA41208309C834B004481C8 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA41207309C8340004481C8 /* HomeView.swift */; };
+		CCA4120A309C8394004481C8 /* ReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA41209309C8389004481C8 /* ReviewView.swift */; };
+		CCA4120C309C8419004481C8 /* CollectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA4120B309C840E004481C8 /* CollectionView.swift */; };
+		CCA4120E309C846D004481C8 /* TownView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA4120D309C8463004481C8 /* TownView.swift */; };
+		CCA41210309C84E9004481C8 /* UploadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA4120F309C84DF004481C8 /* UploadView.swift */; };
+		CCA41212309C855C004481C8 /* AnalysisView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA41211309C8550004481C8 /* AnalysisView.swift */; };
+		CCA41214309C85AD004481C8 /* DocumentPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA41213309C859F004481C8 /* DocumentPreview.swift */; };
+		CCA41216309C8602004481C8 /* CaptureTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA41215309C8601004481C8 /* CaptureTest.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000120 /* edumonster 1.0v.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "edumonster 1.0v.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC9F38FF30ABEC2D00029483 /* MonsterDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonsterDetailView.swift; sourceTree = "<group>"; };
+		CC9F390130ABEC9A00029483 /* MonsterReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonsterReviewView.swift; sourceTree = "<group>"; };
+		CC9F390330ABF7DD00029483 /* MonsterStoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonsterStoryView.swift; sourceTree = "<group>"; };
+		CCA411FB309C7EEB004481C8 /* GameModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameModels.swift; sourceTree = "<group>"; };
+		CCA411FD309C7FC9004481C8 /* GameStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameStore.swift; sourceTree = "<group>"; };
+		CCA411FF309C80EC004481C8 /* StudyFile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyFile.swift; sourceTree = "<group>"; };
+		CCA41201309C8161004481C8 /* GeminiModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiModels.swift; sourceTree = "<group>"; };
+		CCA41203309C81FF004481C8 /* AIQuestionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIQuestionService.swift; sourceTree = "<group>"; };
+		CCA41205309C82C0004481C8 /* OCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRService.swift; sourceTree = "<group>"; };
+		CCA41207309C8340004481C8 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		CCA41209309C8389004481C8 /* ReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewView.swift; sourceTree = "<group>"; };
+		CCA4120B309C840E004481C8 /* CollectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionView.swift; sourceTree = "<group>"; };
+		CCA4120D309C8463004481C8 /* TownView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TownView.swift; sourceTree = "<group>"; };
+		CCA4120F309C84DF004481C8 /* UploadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UploadView.swift; sourceTree = "<group>"; };
+		CCA41211309C8550004481C8 /* AnalysisView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisView.swift; sourceTree = "<group>"; };
+		CCA41213309C859F004481C8 /* DocumentPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentPreview.swift; sourceTree = "<group>"; };
+		CCA41215309C8601004481C8 /* CaptureTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureTest.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		000000000000000000000010 /* App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000130000000 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				CCA411F0309C6930004481C8 /* New Group */,
+				000000000000000000000020 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000020 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000120 /* edumonster 1.0v.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CCA411F0309C6930004481C8 /* New Group */ = {
+			isa = PBXGroup;
+			children = (
+				CCA411F7309C7E12004481C8 /* Services */,
+				CCA411F6309C7E07004481C8 /* AI */,
+				CCA411F5309C69C6004481C8 /* Upload */,
+				CCA411F4309C6988004481C8 /* View */,
+				CCA411F3309C6979004481C8 /* Game */,
+				000000000000000000000010 /* App */,
+			);
+			path = "New Group";
+			sourceTree = "<group>";
+		};
+		CCA411F3309C6979004481C8 /* Game */ = {
+			isa = PBXGroup;
+			children = (
+				CCA411FD309C7FC9004481C8 /* GameStore.swift */,
+				CCA411FB309C7EEB004481C8 /* GameModels.swift */,
+			);
+			path = Game;
+			sourceTree = "<group>";
+		};
+		CCA411F4309C6988004481C8 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				CC9F390330ABF7DD00029483 /* MonsterStoryView.swift */,
+				CC9F390130ABEC9A00029483 /* MonsterReviewView.swift */,
+				CC9F38FF30ABEC2D00029483 /* MonsterDetailView.swift */,
+				CCA4120D309C8463004481C8 /* TownView.swift */,
+				CCA4120B309C840E004481C8 /* CollectionView.swift */,
+				CCA41209309C8389004481C8 /* ReviewView.swift */,
+				CCA41207309C8340004481C8 /* HomeView.swift */,
+				CCA41215309C8601004481C8 /* CaptureTest.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		CCA411F5309C69C6004481C8 /* Upload */ = {
+			isa = PBXGroup;
+			children = (
+				CCA41213309C859F004481C8 /* DocumentPreview.swift */,
+				CCA41211309C8550004481C8 /* AnalysisView.swift */,
+				CCA4120F309C84DF004481C8 /* UploadView.swift */,
+				CCA411FF309C80EC004481C8 /* StudyFile.swift */,
+			);
+			path = Upload;
+			sourceTree = "<group>";
+		};
+		CCA411F6309C7E07004481C8 /* AI */ = {
+			isa = PBXGroup;
+			children = (
+				CCA41203309C81FF004481C8 /* AIQuestionService.swift */,
+				CCA41201309C8161004481C8 /* GeminiModels.swift */,
+			);
+			path = AI;
+			sourceTree = "<group>";
+		};
+		CCA411F7309C7E12004481C8 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				CCA41205309C82C0004481C8 /* OCRService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000100000000 /* edumonster 1.0v */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000110000000 /* Build configuration list for PBXNativeTarget "edumonster 1.0v" */;
+			buildPhases = (
+				000000000000000120000000 /* Sources */,
+				000000000000000130000000 /* Frameworks */,
+				000000000000000140000000 /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				000000000000000000000010 /* App */,
+			);
+			name = "edumonster 1.0v";
+			productName = MyApp;
+			productReference = 000000000000000000000120 /* edumonster 1.0v.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					000000000000000100000000 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000010000000 /* Build configuration list for PBXProject "edumonster 1.0v" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000001;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 90;
+			productRefGroup = 000000000000000000000020 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000100000000 /* edumonster 1.0v */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000140000000 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000120000000 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+				CCA41214309C85AD004481C8 /* DocumentPreview.swift in Sources */,
+				CC9F390430ABF7E900029483 /* MonsterStoryView.swift in Sources */,
+				CCA411FC309C7EF6004481C8 /* GameModels.swift in Sources */,
+				CCA41208309C834B004481C8 /* HomeView.swift in Sources */,
+				CCA41216309C8602004481C8 /* CaptureTest.swift in Sources */,
+				CCA41200309C80FC004481C8 /* StudyFile.swift in Sources */,
+				CCA41206309C82CA004481C8 /* OCRService.swift in Sources */,
+				CCA4120C309C8419004481C8 /* CollectionView.swift in Sources */,
+				CCA41212309C855C004481C8 /* AnalysisView.swift in Sources */,
+				CCA411FE309C7FD3004481C8 /* GameStore.swift in Sources */,
+				CC9F390030ABEC3100029483 /* MonsterDetailView.swift in Sources */,
+				CCA41204309C8210004481C8 /* AIQuestionService.swift in Sources */,
+				CCA4120E309C846D004481C8 /* TownView.swift in Sources */,
+				CC9F390230ABEC9B00029483 /* MonsterReviewView.swift in Sources */,
+				CCA4120A309C8394004481C8 /* ReviewView.swift in Sources */,
+				CCA41210309C84E9004481C8 /* UploadView.swift in Sources */,
+				CCA41202309C816B004481C8 /* GeminiModels.swift in Sources */,
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000011000000 /* Debug configuration for PBXProject "edumonster 1.0v" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DRIVERKIT_DEPLOYMENT_TARGET = 27.0;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PROJECT_UNIQUE_VALUE = NP4JRWVX;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TVOS_DEPLOYMENT_TARGET = 27.0;
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
+				XROS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Debug;
+		};
+		000000000000000012000000 /* Release configuration for PBXProject "edumonster 1.0v" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DRIVERKIT_DEPLOYMENT_TARGET = 27.0;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PROJECT_UNIQUE_VALUE = NP4JRWVX;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				TVOS_DEPLOYMENT_TARGET = 27.0;
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
+				XROS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Release;
+		};
+		000000000000000111000000 /* Debug configuration for PBXNativeTarget "edumonster 1.0v" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "devplaceholder.$(PROJECT_UNIQUE_VALUE:identifier).$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+			};
+			name = Debug;
+		};
+		000000000000000112000000 /* Release configuration for PBXNativeTarget "edumonster 1.0v" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "devplaceholder.$(PROJECT_UNIQUE_VALUE:identifier).$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000010000000 /* Build configuration list for PBXProject "edumonster 1.0v" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000011000000 /* Debug configuration for PBXProject "edumonster 1.0v" */,
+				000000000000000012000000 /* Release configuration for PBXProject "edumonster 1.0v" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		000000000000000110000000 /* Build configuration list for PBXNativeTarget "edumonster 1.0v" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000111000000 /* Debug configuration for PBXNativeTarget "edumonster 1.0v" */,
+				000000000000000112000000 /* Release configuration for PBXNativeTarget "edumonster 1.0v" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000000 /* Project object */;
+}
